@@ -4,7 +4,6 @@
     <TargetFramework>net11.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <UserSecretsId>dotnet-TaskProcessor-9df4a0dc-a9a9-489f-b81c-7bd729c69284</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
@@ -15,4 +14,5 @@
   <ItemGroup>
     <ProjectReference Include="..\Messaging.Contracts\Messaging.Contracts.csproj" />
   </ItemGroup>
+
 </Project>
