@@ -1,6 +1,7 @@
 using RabbitMQ.Client;
 using TaskProcessor;
 
+
 var builder = Host.CreateApplicationBuilder(args);
 
 builder.Services.AddSingleton<IConnection>(_ =>
